@@ -22,4 +22,7 @@ Para que el programa reconozca una gramática correctamete esta debe estar en el
 
 Gramáticas válidas:
 
-- [Ejemplo sencillo](./docs/test_standard.txt)
+- [Ejemplo standard](https://github.com/chamale-rac/grammar-server/blob/main/docs/test_standard.txt)
+- [Ejemplo sencillo](https://github.com/chamale-rac/grammar-server/blob/main/docs/test_easy.txt)
+- [Ejemplo normal](https://github.com/chamale-rac/grammar-server/blob/main/docs/test_normal.txt)
+- [Ejemplo dificil](https://github.com/chamale-rac/grammar-server/blob/main/docs/test_hard.txt)
