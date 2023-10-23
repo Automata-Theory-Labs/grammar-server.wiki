@@ -20,7 +20,7 @@ Para que el programa reconozca una gramática correctamete esta debe estar en el
 
 ## Ejemplos
 
-Gramáticas válidas:
+Ejemplos válidos:
 
 - [Ejemplo standard](https://github.com/chamale-rac/grammar-server/blob/main/docs/test_standard.txt)
 - [Ejemplo sencillo](https://github.com/chamale-rac/grammar-server/blob/main/docs/test_easy.txt)
