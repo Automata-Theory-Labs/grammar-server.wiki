@@ -1,5 +1,3 @@
-# Ejemplos
-
 ## Gramáticas válidas
 
 Para que el programa reconozca una gramática correctamete esta debe estar en el siguiente formato:
