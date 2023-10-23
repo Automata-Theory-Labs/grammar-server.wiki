@@ -1,5 +1,7 @@
 # Ejemplos
 
+## Gramáticas válidas
+
 Para que el programa reconozca una gramática correctamete esta debe estar en el siguiente formato:
 
 1. Cada línea de la gramática debe seguir el siguiente formato: no-terminal -> producción1 | producción2 | producción3 ... Donde "no-terminal" representa un símbolo no terminal y "producción" representa una secuencia de símbolos terminales y/o no terminales.
@@ -15,3 +17,5 @@ Para que el programa reconozca una gramática correctamete esta debe estar en el
 6. El no terminal de la primera línea de la gramática será definido como simbolo inicial si no se especifica.
 
 7. Si no se define un símbolo inicial, el programa creará automáticamente un nuevo no terminal como el símbolo inicial.
+
+## Ejemplos
