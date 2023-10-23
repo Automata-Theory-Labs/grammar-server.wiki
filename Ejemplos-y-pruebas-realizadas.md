@@ -1,1 +1,17 @@
-aaa
+# Ejemplos
+
+Para que el programa reconozca una gramática correctamete esta debe estar en el siguiente formato:
+
+1. Cada línea de la gramática debe seguir el siguiente formato: no-terminal -> producción1 | producción2 | producción3 ... Donde "no-terminal" representa un símbolo no terminal y "producción" representa una secuencia de símbolos terminales y/o no terminales.
+
+2. Los no terminales deben tener el siguiente formato: si la longitud es 1, debe ser una letra mayúscula; de lo contrario, puede ser una combinación de letras mayúsculas y números.
+
+3. Los terminales son representados por palabras en minúscula y números individuales.
+
+4. Las producciones pueden contener tanto símbolos terminales como no terminales, y cada regla dentro de una producción puede ser terminal o no terminal.
+
+5. Las producciones se separan por el símbolo "|" y los símbolos dentro de una producción se separan por espacios.
+
+6. El no terminal de la primera línea de la gramática será definido como simbolo inicial si no se especifica.
+
+7. Si no se define un símbolo inicial, el programa creará automáticamente un nuevo no terminal como el símbolo inicial.
