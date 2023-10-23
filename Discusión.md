@@ -1,0 +1,5 @@
+Dentro de las mayores dificultades de la simplificación de la gramática encontré, la transformación final a CNF, dado que los procesos de definición de términos inútiles y que no producen se torna compleja desde un punto de vista de programación dado que se debe alcanzar en profundidad las transitividades dentro de las gramáticas que pueden determinar la producción o no de un término.
+
+Tambien, cabe destacar que generar las posibles combinaciones al remover los terminales epsilon fue un reto considerable, necesité hacer uso de librerías como itertools y combinatoria.
+
+Como proyecto educativo y exploratorio considero que haberme enfocado en el modelado de datos fue una buena decisión, sin embargo, considero que para proyectos de distinta índole pero con el mismo objetivo es recomendable enfocarse en el modelado de procesos para obtener un mejor rendimiento. Así como el buscar información de algoritmos previamente desarrollados.
