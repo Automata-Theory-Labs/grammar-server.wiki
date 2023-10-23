@@ -16,4 +16,10 @@ Para que el programa reconozca una gramática correctamete esta debe estar en el
 
 7. Si no se define un símbolo inicial, el programa creará automáticamente un nuevo no terminal como el símbolo inicial.
 
+8. Epsilon debe ser representado por ϵ
+
 ## Ejemplos
+
+Gramáticas válidas:
+
+- [Ejemplo sencillo](./docs/test_standard.txt)
