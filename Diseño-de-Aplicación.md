@@ -1,0 +1,6 @@
+
+En el proyecto, inicialmente me enfoqué en explorar el proceso de simplificación de gramática. Durante esta etapa, tomé la decisión de utilizar una estructura de datos basada en sets (conjuntos) para facilitar la organización y el almacenamiento de los datos. Opté por utilizar sets para representar las producciones de las gramáticas en Python, aprovechando sus características de no repetición, no orden y las operaciones de conjunto integradas que ofrecen. Además, decidí utilizar tuplas exclusivamente para las distintas reglas de cada producción, debido a su inmutabilidad y eficiencia.
+
+Este enfoque de modelado se acopla al método de modelado de datos, ya que se centra en la estructura y organización de los datos utilizados en la aplicación.
+
+A pesar de que este enfoque de modelado me permitió programar de manera relativamente sencilla, debo reconocer que no resultó eficiente en términos de rendimiento. No me enfoqué tanto en optimizar los algoritmos, ya que intenté seguir de manera análoga los procesos manuales. Conforme avanzaba el proyecto, me di cuenta de que esta falta de optimización afectaba el rendimiento y generaba pasos innecesarios.
